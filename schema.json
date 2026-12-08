@@ -1,0 +1,189 @@
+{
+  "hotel": {
+    "type": "category",
+    "options": [
+      "City Hotel",
+      "Resort Hotel"
+    ],
+    "default": "City Hotel"
+  },
+  "lead_time": {
+    "type": "number",
+    "min": 0.0,
+    "max": 467.0,
+    "default": 49.0,
+    "integer": true
+  },
+  "arrival_date_year": {
+    "type": "number",
+    "min": 2015.0,
+    "max": 2017.0,
+    "default": 2016.0,
+    "integer": true
+  },
+  "arrival_date_month": {
+    "type": "category",
+    "options": [
+      "April",
+      "August",
+      "December",
+      "February",
+      "January",
+      "July",
+      "June",
+      "March",
+      "May",
+      "November",
+      "October",
+      "September"
+    ],
+    "default": "August"
+  },
+  "stays_in_weekend_nights": {
+    "type": "number",
+    "min": 0.0,
+    "max": 8.0,
+    "default": 1.0,
+    "integer": true
+  },
+  "stays_in_week_nights": {
+    "type": "number",
+    "min": 0.0,
+    "max": 13.0,
+    "default": 2.0,
+    "integer": true
+  },
+  "adults": {
+    "type": "number",
+    "min": 0.0,
+    "max": 50.0,
+    "default": 2.0,
+    "integer": true
+  },
+  "children": {
+    "type": "number",
+    "min": 0.0,
+    "max": 10.0,
+    "default": 0.0,
+    "integer": true
+  },
+  "babies": {
+    "type": "number",
+    "min": 0.0,
+    "max": 9.0,
+    "default": 0.0,
+    "integer": true
+  },
+  "meal": {
+    "type": "category",
+    "options": [
+      "BB",
+      "FB",
+      "HB",
+      "SC",
+      "Undefined"
+    ],
+    "default": "BB"
+  },
+  "market_segment": {
+    "type": "category",
+    "options": [
+      "Aviation",
+      "Complementary",
+      "Corporate",
+      "Direct",
+      "Groups",
+      "Offline TA/TO",
+      "Online TA",
+      "Undefined"
+    ],
+    "default": "Online TA"
+  },
+  "distribution_channel": {
+    "type": "category",
+    "options": [
+      "Corporate",
+      "Direct",
+      "GDS",
+      "TA/TO",
+      "Undefined"
+    ],
+    "default": "TA/TO"
+  },
+  "is_repeated_guest": {
+    "type": "number",
+    "min": 0.0,
+    "max": 1.0,
+    "default": 0.0,
+    "integer": true
+  },
+  "previous_cancellations": {
+    "type": "number",
+    "min": 0.0,
+    "max": 25.0,
+    "default": 0.0,
+    "integer": true
+  },
+  "previous_bookings_not_canceled": {
+    "type": "number",
+    "min": 0.0,
+    "max": 71.0,
+    "default": 0.0,
+    "integer": true
+  },
+  "reserved_room_type": {
+    "type": "category",
+    "options": [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E",
+      "F",
+      "G",
+      "H",
+      "L"
+    ],
+    "default": "A"
+  },
+  "deposit_type": {
+    "type": "category",
+    "options": [
+      "No Deposit",
+      "Non Refund",
+      "Refundable"
+    ],
+    "default": "No Deposit"
+  },
+  "customer_type": {
+    "type": "category",
+    "options": [
+      "Contract",
+      "Group",
+      "Transient",
+      "Transient-Party"
+    ],
+    "default": "Transient"
+  },
+  "adr": {
+    "type": "number",
+    "min": 0.0,
+    "max": 319.25,
+    "default": 99.0,
+    "integer": false
+  },
+  "required_car_parking_spaces": {
+    "type": "number",
+    "min": 0.0,
+    "max": 8.0,
+    "default": 0.0,
+    "integer": true
+  },
+  "total_of_special_requests": {
+    "type": "number",
+    "min": 0.0,
+    "max": 5.0,
+    "default": 0.0,
+    "integer": true
+  }
+}
